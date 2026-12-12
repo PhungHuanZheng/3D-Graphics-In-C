@@ -5,7 +5,7 @@ OpenGL only used to draw triangles on screen and colour them in. Supports any tr
 ## Projection
 Utah teapot (16 resolution, 19k individual vertices) runs at around 50FPS.
 <p align="center"><img width="680" height="518" alt="image" src="https://github.com/user-attachments/assets/39ff662c-c59a-441f-b191-3a062766ff17" /></p>
-<div align="center">gifs/utah_teapot.png</div>
+<div align="center">utah_teapot.png</div>
 
 ## Movement
 Camera controllable via:
@@ -19,9 +19,8 @@ Camera controllable via:
 - Right Arrow: Look right
 - Up Arrow:    Look up
 - Down Arrow:  Look down
-https://github.com/user-attachments/assets/c1f64737-dfe0-44e7-9d42-6efca7aeef3a
-
-
+<p align="center"><img width="400" height="400" alt="ezgif com-resize" src="https://github.com/user-attachments/assets/cd56b57c-f7f2-4b0e-b0d8-eb9582e68a01" /></p>
+<div align="center">utah_teapot.png</div>
 
 ## Lighting 
 TODO
